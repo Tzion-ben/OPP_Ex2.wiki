@@ -2,7 +2,7 @@ This class implements the graph interface:The graph interface represents a direc
 The interface has a road-system or communication network in mind - and should support a large number of nodes (over 100,000).
 
 _The Dgraph's edges and nodes are based on the HashMap Data Structure:_
-## That include the following methods:
+## That class include the following methods:
 - GetNode: this method returns the specific vertex by his id in O(1).
 - GetEdge: this method returns a specific edge with unique source and destination in O(1).
 - AddNode: this method add a node to the graph.
