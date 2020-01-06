@@ -5,7 +5,10 @@ This project is about create a data structure of a directional graph, that inclu
 This project include another class that is a class of Algorithms that works on directional graph. This class include some methods like: a method to check if specific graph is connected or not, a method to find the shortest path from source node to directional node and so no.
 
 _This project includes the classes below:_
-### Data structure classes: 
+### Data structure classes for the nodes (Vהrtices), edges and DGraph: 
 1. [Edge Data](https://github.com/Tzion-ben/OPP_Ex2/wiki/Edge-Data)
 2. [Node Data (Vertex)](https://github.com/Tzion-ben/OPP_Ex2/wiki/Node-Data-(Vertex))
 3. [DGraph](https://github.com/Tzion-ben/OPP_Ex2/wiki/DGrapg)
+
+###Algorithms class:
+* [GrapgAlgo](https://github.com/Tzion-ben/OPP_Ex2/wiki/GraphAlgo)
