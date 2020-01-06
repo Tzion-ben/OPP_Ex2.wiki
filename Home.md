@@ -10,5 +10,8 @@ _This project includes the classes below:_
 2. [Node Data (Vertex)](https://github.com/Tzion-ben/OPP_Ex2/wiki/Node-Data-(Vertex))
 3. [DGraph](https://github.com/Tzion-ben/OPP_Ex2/wiki/DGrapg)
 
-### Algorithms class:
+### Algorithms class ,this class include Graph Theory algorithms:
 * [GrapgAlgo](https://github.com/Tzion-ben/OPP_Ex2/wiki/GraphAlgo)
+
+### GUI class, this class drawing the graph :
+* [GraphGui](https://github.com/Tzion-ben/OPP_Ex2/wiki/GraphGui)
