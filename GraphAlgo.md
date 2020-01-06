@@ -1,4 +1,4 @@
-This class implements the graph_aAgorithms interface:This interface represents the "regular" Graph Theory algorithms including:
+This class implements the graph_aAgorithms interface:This interface represents the "regular" Graph Theory algorithms:
 
 ## That class include the following methods:
 - init(graph g): this method Initializing graphAlgo from graph type DGraph.
